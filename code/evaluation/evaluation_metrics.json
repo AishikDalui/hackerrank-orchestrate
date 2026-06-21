@@ -1,0 +1,151 @@
+{
+  "metrics": {
+    "claim_status": {
+      "field": "claim_status",
+      "accuracy": 0.85,
+      "correct": 17,
+      "total": 20,
+      "mismatches": [
+        {
+          "row": 2,
+          "predicted": "contradicted",
+          "expected": "supported"
+        },
+        {
+          "row": 5,
+          "predicted": "supported",
+          "expected": "contradicted"
+        },
+        {
+          "row": 20,
+          "predicted": "supported",
+          "expected": "contradicted"
+        }
+      ]
+    },
+    "issue_type": {
+      "field": "issue_type",
+      "accuracy": 0.85,
+      "correct": 17,
+      "total": 20,
+      "mismatches": [
+        {
+          "row": 2,
+          "predicted": "broken_part",
+          "expected": "scratch"
+        },
+        {
+          "row": 5,
+          "predicted": "dent",
+          "expected": "scratch"
+        },
+        {
+          "row": 20,
+          "predicted": "torn_packaging",
+          "expected": "none"
+        }
+      ]
+    },
+    "object_part": {
+      "field": "object_part",
+      "accuracy": 1.0,
+      "correct": 20,
+      "total": 20,
+      "mismatches": []
+    },
+    "evidence_standard_met": {
+      "field": "evidence_standard_met",
+      "accuracy": 1.0,
+      "correct": 20,
+      "total": 20,
+      "mismatches": []
+    },
+    "valid_image": {
+      "field": "valid_image",
+      "accuracy": 1.0,
+      "correct": 20,
+      "total": 20,
+      "mismatches": []
+    },
+    "severity": {
+      "field": "severity",
+      "accuracy": 0.85,
+      "correct": 17,
+      "total": 20,
+      "mismatches": [
+        {
+          "row": 2,
+          "predicted": "medium",
+          "expected": "low"
+        },
+        {
+          "row": 5,
+          "predicted": "medium",
+          "expected": "low"
+        },
+        {
+          "row": 20,
+          "predicted": "medium",
+          "expected": "none"
+        }
+      ]
+    },
+    "risk_flags": {
+      "field": "risk_flags",
+      "avg_f1": 0.8829,
+      "total": 20,
+      "mismatches": [
+        {
+          "row": 2,
+          "predicted": "claim_mismatch",
+          "expected": "none",
+          "f1": 0
+        },
+        {
+          "row": 5,
+          "predicted": "user_history_risk;manual_review_required",
+          "expected": "claim_mismatch;user_history_risk;manual_review_required",
+          "f1": 0.8
+        },
+        {
+          "row": 7,
+          "predicted": "none",
+          "expected": "blurry_image",
+          "f1": 0
+        },
+        {
+          "row": 20,
+          "predicted": "text_instruction_present;user_history_risk;manual_review_required",
+          "expected": "damage_not_visible;text_instruction_present;user_history_risk;manual_review_required",
+          "f1": 0.857
+        }
+      ]
+    },
+    "supporting_image_ids": {
+      "field": "supporting_image_ids",
+      "avg_f1": 0.9667,
+      "total": 20,
+      "mismatches": [
+        {
+          "row": 5,
+          "predicted": "img_1;img_2",
+          "expected": "img_1",
+          "f1": 0.667
+        },
+        {
+          "row": 20,
+          "predicted": "img_1",
+          "expected": "img_1;img_2",
+          "f1": 0.667
+        }
+      ]
+    }
+  },
+  "api_summary": {
+    "total_calls": 20,
+    "total_input_tokens": 129466,
+    "total_output_tokens": 2591,
+    "total_images": 29,
+    "estimated_cost_usd": 0.3496
+  }
+}

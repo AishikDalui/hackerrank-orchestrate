@@ -1,0 +1,5 @@
+.env
+code/.venv/
+code/.cache/
+code/__pycache__/
+code/evaluation/__pycache__/
